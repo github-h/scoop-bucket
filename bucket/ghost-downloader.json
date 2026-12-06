@@ -1,6 +1,6 @@
 {
     "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-    "version": "4.6.4",
+    "version": "4.6.5",
     "description": "Modern downloader supporting HTTP, BitTorrent/Magnet, FTP, M3U8, MPEG-DASH, eD2k, plus YouTube/Bilibili/GitHub/HuggingFace.",
     "homepage": "https://gd.xychr.com/",
     "license": "GPL-3.0-only",
@@ -10,8 +10,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/releases/download/v4.6.4/Ghost-Downloader-v4.6.4-Windows-x86_64.zip",
-            "hash": "c0e355daecafafb2b639eba21d7c0d137bc54f6ab63de2a71f617f4c716340fb"
+            "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/releases/download/v4.6.5/Ghost-Downloader-v4.6.5-Windows-x86_64.zip",
+            "hash": "8ff28db9f77937d850fc03bcd2033fb38092b73524ad30b8f7dbe2c61fbb3491"
         }
     },
     "pre_install": "New-Item -ItemType Directory -Force -Path \"$dir\\GhostDownloader\" | Out-Null",
